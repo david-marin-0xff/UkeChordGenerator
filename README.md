@@ -15,3 +15,4 @@ This is a **Windows Forms app** in C# to generate ukulele chord progressions.
 
 The app is currently functional and can generate basic chords with diagrams.
 
+**The C# logic works well, but the music theory and overall richness need further enhancement**
