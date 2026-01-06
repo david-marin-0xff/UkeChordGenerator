@@ -11,5 +11,7 @@ This is a **Windows Forms app** in C# to generate ukulele chord progressions.
 4. Improve chord diagram drawing and scaling
 5. Possibly save generated progressions to file or export as images
 
+<img width="850" height="420" alt="image" src="https://github.com/user-attachments/assets/a8a9c3ab-5886-49c1-8803-515e89210e4c" />
+
 The app is currently functional and can generate basic chords with diagrams.
 
